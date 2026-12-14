@@ -79,7 +79,7 @@
         
         .card:hover { border-color: rgba(212,175,55,.5); box-shadow: 0 10px 40px rgba(0,0,0,.5); }
         
-        .card-img { width: 120px; height: 140px; margin-bottom: 20px; position: relative; }
+        .card-img { width: 130px; height: 160px; margin-bottom: 20px; position: relative; }
         .card h3 { font-size: 20px; color: var(--gold-soft); margin-bottom: 8px; }
         .card .subtitle { font-size: 12px; color: var(--mint); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 12px; }
         .card p { font-size: 13px; color: var(--dim); margin-bottom: 20px; line-height: 1.5; flex-grow: 1; }
@@ -201,16 +201,16 @@
             imgDiv.className = 'card-img';
             
             const jar = document.createElement('div');
-            jar.style.width = '80px';
-            jar.style.height = '120px';
+            jar.style.width = '85px';
+            jar.style.height = '135px';
             jar.style.background = 'linear-gradient(90deg, #1A0D06 0%, #3E1F0F 20%, #5C331A 50%, #3E1F0F 80%, #1A0D06 100%)';
-            jar.style.borderRadius = '12px 12px 16px 16px';
+            jar.style.borderRadius = '10px 10px 14px 14px';
             jar.style.margin = '0 auto';
             jar.style.position = 'relative';
             jar.style.boxShadow = 'inset -5px 0 15px rgba(0,0,0,0.8), inset 5px 0 15px rgba(0,0,0,0.5), 0 10px 20px rgba(0,0,0,0.5)';
             
             const lid = document.createElement('div');
-            lid.style.width = '84px';
+            lid.style.width = '89px';
             lid.style.height = '25px';
             lid.style.background = 'linear-gradient(90deg, #0A0A0A 0%, #222 50%, #0A0A0A 100%)';
             lid.style.borderRadius = '6px 6px 2px 2px';
@@ -220,8 +220,8 @@
             lid.style.boxShadow = 'inset 0 -2px 5px rgba(255,255,255,0.1), 0 2px 5px rgba(0,0,0,0.5)';
             
             const label = document.createElement('div');
-            label.style.width = '74px';
-            label.style.height = '60px';
+            label.style.width = '79px';
+            label.style.height = '75px';
             label.style.background = '#E8DCC4';
             label.style.position = 'absolute';
             label.style.top = '35px';
@@ -233,21 +233,22 @@
             label.style.justifyContent = 'center';
             label.style.boxShadow = 'inset 0 0 5px rgba(0,0,0,0.2)';
             label.style.fontFamily = 'sans-serif';
+            label.style.overflow = 'hidden';
             
             // Надписи на этикетке (обновлено под макет Азалии)
             let labelName = 'ПРЕМИУМ';
             let labelSub = '90 КАПС';
             if (p.id === 1) { labelName = 'МАГНИЯ ХЕЛАТ ОПТИМУМ'; labelSub = 'магний бисглицинат'; }
-            if (p.id === 2) { labelName = 'ВИТАМИН D'; labelSub = '90 КАПСУЛ'; }
-            if (p.id === 4) { labelName = 'B-КОМПЛЕКС'; labelSub = '90 КАПСУЛ'; }
-            if (p.id === 5) { labelName = 'ОМЕГА-3'; labelSub = '90 КАПСУЛ'; }
+            if (p.id === 2) { labelName = 'ВИТАМИН D'; labelSub = 'иммунитет и кости'; }
+            if (p.id === 4) { labelName = 'B-КОМПЛЕКС'; labelSub = 'энергия и нервы'; }
+            if (p.id === 5) { labelName = 'ОМЕГА-3'; labelSub = 'сердце и мозг'; }
 
             label.innerHTML = `
-                <div style="font-size: 6px; color: #8a6a14; letter-spacing: 1px; margin-bottom: 2px;">TUT HEALTH</div>
-                <div style="font-size: 8px; font-weight: bold; color: #1A0D06; font-family: serif; line-height: 1.1; text-align: center;">${labelName}</div>
-                <div style="font-size: 5px; color: #5C331A; margin-top: 2px; text-align: center;">${labelSub}</div>
+                <div style="font-size: 5px; color: #8a6a14; letter-spacing: 0.5px; margin-bottom: 2px;">TUT HEALTH</div>
+                <div style="font-size: 7px; font-weight: bold; color: #1A0D06; font-family: serif; line-height: 1.1; text-align: center;">${labelName}</div>
+                <div style="font-size: 4px; color: #5C331A; margin-top: 2px; text-align: center;">${labelSub}</div>
                 <div style="width: 20px; height: 1px; background: #8a6a14; margin: 3px 0;"></div>
-                <div style="font-size: 5px; color: #5C331A;">90 КАПСУЛ</div>
+                <div style="font-size: 4px; color: #5C331A;">90 КАПСУЛ</div>
             `;
             
             jar.appendChild(lid);
