@@ -180,11 +180,10 @@
     <script>
         // Данные товаров
         const products = [
-            { id: 1, name: 'Магний бисглицинат', sub: 'Сон и восстановление', desc: 'Премиальная форма хелатного магния. 360 мг элементарного магния в 3 капсулах для максимального эффекта. 90 капсул.', price: 1300 },
-            { id: 2, name: 'D3 + K2', sub: 'Иммунитет и кости', desc: 'Капсулы для поддержки иммунитета и здоровья костей.', price: 0 },
-            { id: 3, name: 'Магний порошковый', sub: 'Большая банка', desc: 'Удобная форма для тех, кто не любит капсулы.', price: 0 },
-            { id: 4, name: 'B-комплекс Премиум', sub: 'Энергия и нервная система', desc: 'Активные формы витаминов группы B.', price: 0 },
-            { id: 5, name: 'Омега-3', sub: 'Сердце и мозг', desc: 'Высокая концентрация EPA/DHA.', price: 0 }
+            { id: 1, name: 'Магний бисглицинат', sub: 'Сон и восстановление', desc: 'Премиальная форма хелатного магния. 360 мг элементарного магния в 3 капсулах для максимального эффекта. 90 капсул. БАД. Не является лекарственным средством.', price: 1300 },
+            { id: 2, name: 'Витамин D', sub: 'Иммунитет и кости', desc: 'Капсулы для поддержки иммунитета и здоровья костей. БАД. Не является лекарственным средством.', price: 0 },
+            { id: 4, name: 'B-комплекс Премиум', sub: 'Энергия и нервная система', desc: 'Активные формы витаминов группы B. БАД. Не является лекарственным средством.', price: 0 },
+            { id: 5, name: 'Омега-3', sub: 'Сердце и мозг', desc: 'Высокая концентрация EPA/DHA. БАД. Не является лекарственным средством.', price: 0 }
         ];
 
         const carousel = document.getElementById('carousel');
@@ -235,21 +234,20 @@
             label.style.boxShadow = 'inset 0 0 5px rgba(0,0,0,0.2)';
             label.style.fontFamily = 'sans-serif';
             
-            // Надписи на этикетке
+            // Надписи на этикетке (обновлено под макет Азалии)
             let labelName = 'ПРЕМИУМ';
             let labelSub = '90 КАПС';
-            if (p.id === 1) { labelName = 'МАГНИЙ'; labelSub = 'BISGLYCINATE'; }
-            if (p.id === 2) { labelName = 'D3 + K2'; labelSub = 'PREMIUM'; }
-            if (p.id === 3) { labelName = 'МАГНИЙ'; labelSub = 'ПОРОШОК'; }
-            if (p.id === 4) { labelName = 'B-КОМПЛЕКС'; labelSub = 'PREMIUM'; }
-            if (p.id === 5) { labelName = 'ОМЕГА-3'; labelSub = 'PREMIUM'; }
+            if (p.id === 1) { labelName = 'МАГНИЯ ХЕЛАТ ОПТИМУМ'; labelSub = 'магний бисглицинат'; }
+            if (p.id === 2) { labelName = 'ВИТАМИН D'; labelSub = '90 КАПСУЛ'; }
+            if (p.id === 4) { labelName = 'B-КОМПЛЕКС'; labelSub = '90 КАПСУЛ'; }
+            if (p.id === 5) { labelName = 'ОМЕГА-3'; labelSub = '90 КАПСУЛ'; }
 
             label.innerHTML = `
                 <div style="font-size: 6px; color: #8a6a14; letter-spacing: 1px; margin-bottom: 2px;">TUT HEALTH</div>
-                <div style="font-size: 10px; font-weight: bold; color: #1A0D06; font-family: serif;">${labelName}</div>
-                <div style="font-size: 5px; color: #5C331A; margin-top: 2px;">${labelSub}</div>
+                <div style="font-size: 8px; font-weight: bold; color: #1A0D06; font-family: serif; line-height: 1.1; text-align: center;">${labelName}</div>
+                <div style="font-size: 5px; color: #5C331A; margin-top: 2px; text-align: center;">${labelSub}</div>
                 <div style="width: 20px; height: 1px; background: #8a6a14; margin: 3px 0;"></div>
-                <div style="font-size: 5px; color: #5C331A;">${p.id === 3 ? 'БОЛЬШАЯ БАНКА' : '90 КАПСУЛ'}</div>
+                <div style="font-size: 5px; color: #5C331A;">90 КАПСУЛ</div>
             `;
             
             jar.appendChild(lid);
